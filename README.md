@@ -15,7 +15,8 @@ ________________________________________<br>
 •	Copper straight-through cables for LAN links; Serial DCE/DTE cable for WAN link <br>
 ________________________________________<br>
 # Network Topology Diagram
-<img width="1920" height="1200" alt="Screenshot (341)" src="https://github.com/user-attachments/assets/25cf0b7c-a0b6-466a-9088-58e9c1ff60ba" />
+<img width="1920" height="1200" alt="Screenshot (357)" src="https://github.com/user-attachments/assets/410e4fb1-5ed2-4c7b-98e8-89cbbbc426a3" />
+
 
 
 ________________________________________<br>
@@ -117,11 +118,12 @@ ________________________________________<br>
 # Output (Attach Screenshots)
 
 
-<img width="1920" height="1200" alt="Screenshot (346)" src="https://github.com/user-attachments/assets/8632ee64-91a0-4c88-b5b9-988c07ba499e" />
+<img width="1920" height="1200" alt="Screenshot (354)" src="https://github.com/user-attachments/assets/fcd0c964-b03c-4d7b-a53c-03594be439b3" />
 
-<img width="1920" height="1200" alt="Screenshot (345)" src="https://github.com/user-attachments/assets/12238994-75a4-4ee2-b874-4d232f85845c" />
+<img width="1920" height="1200" alt="Screenshot (355)" src="https://github.com/user-attachments/assets/f6fb07e7-ee0c-4ef1-a9a5-b11aaa6601f3" />
 
-<img width="1920" height="1200" alt="Screenshot (344)" src="https://github.com/user-attachments/assets/11081486-8eb0-436d-b752-47b37c763a89" />
+<img width="1920" height="1200" alt="Screenshot (356)" src="https://github.com/user-attachments/assets/77636f18-7222-4407-807e-69b568c4952b" />
+
 
 
 •	show ip interface brief on R1 and R2 (after configuration)<br>
